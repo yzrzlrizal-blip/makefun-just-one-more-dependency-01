@@ -1,0 +1,1 @@
+I need just one more dependency — a 9-byte is-odd helper — plus its 214 transitive friends, who apparently cannot be left home alone.
